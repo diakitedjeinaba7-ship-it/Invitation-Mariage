@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#3A2218">
+<title>Djeinaba &amp; Ousmane — Invitation de mariage</title>
+<meta name="description" content="Vous êtes invités au mariage de Djeinaba et Ousmane, le 1er janvier 2027.">
+<meta property="og:title" content="Djeinaba & Ousmane — Invitation de mariage">
+<meta property="og:image" content="accueil.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500;600&family=Cinzel:wght@400;600&family=Jost:wght@300;400;500&family=Pinyon+Script&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="lock">
+
+<!-- OUVERTURE : l'enveloppe -->
+<div id="intro">
+  <div class="scene">
+    <div class="env" id="env">
+      <div class="card"><div><span class="script" id="cardNames"></span><small id="cardDate"></small></div></div>
+      <div class="pocket"></div>
+      <div class="flap"></div>
+      <div class="seal script" aria-hidden="true" id="sealTxt"></div>
+    </div>
+    <button id="openBtn" class="btn">Ouvrir notre invitation</button>
+  </div>
+</div>
+
+<main id="site">
+  <!-- 1. ACCUEIL -->
+  <header class="hero" id="accueil">
+    <img src="accueil.jpg" alt="Djeinaba et Ousmane">
+    <div class="hero-in">
+      <p class="kicker">Nous nous marions</p>
+      <h1 class="script"><span id="n1"></span><span class="amp"> &amp; </span><span id="n2"></span></h1>
+      <p class="welcome" id="welcome"></p>
+      <p class="date" id="dateTxt"></p>
+      <div class="count" id="count" aria-live="off">
+        <div><b id="cd">0</b><span>jours</span></div>
+        <div><b id="ch">0</b><span>heures</span></div>
+        <div><b id="cm">0</b><span>minutes</span></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- 2. NOTRE HISTOIRE -->
+  <section id="histoire">
+    <p class="kicker rv">Notre histoire</p>
+    <h2 class="split">Trois dates, une seule histoire</h2>
+    <ol class="tl" id="tl"></ol>
+  </section>
+
+  <!-- 3. GALERIE -->
+  <section id="galerie" class="wide">
+    <p class="kicker rv">Galerie</p>
+    <h2 class="split">Quelques souvenirs</h2>
+    <div class="gal" id="gal"></div>
+  </section>
+
+  <!-- 4. PROGRAMME -->
+  <section id="programme">
+    <p class="kicker rv">Le programme</p>
+    <h2 class="split">Le jour J, heure par heure</h2>
+    <ul class="prog" id="prog"></ul>
+  </section>
+
+  <!-- 5. LIEU -->
+  <section id="lieu">
+    <p class="kicker rv">Le lieu</p>
+    <h2 class="split">Où nous retrouver</h2>
+    <p class="center rv" id="adresse"></p>
+    <div class="map rv"><iframe id="map" title="Carte du lieu" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+    <p class="center rv"><a class="btn" id="itin" target="_blank" rel="noopener">Ouvrir l'itinéraire</a></p>
+  </section>
+
+  <!-- 6. TENUE -->
+  <section id="tenue">
+    <p class="kicker rv">Tenue</p>
+    <h2 class="split">Dress code</h2>
+    <p class="center rv" id="tenueTxt"></p>
+    <div class="sw rv" id="sw"></div>
+  </section>
+
+  <!-- 7. RSVP -->
+  <section id="rsvp">
+    <p class="kicker rv">Confirmer ma présence</p>
+    <h2 class="split">Serez-vous des nôtres ?</h2>
+    <p class="center rv" id="rsvpTxt"></p>
+    <p class="center rv"><a class="btn" id="rsvpBtn" target="_blank" rel="noopener">Confirmer ma présence</a></p>
+  </section>
+
+  <!-- 8. PIED DE PAGE -->
+  <footer>
+    <p class="rv">Merci de faire partie de notre histoire</p>
+    <p class="script ini rv" id="ini"></p>
+    <p class="tag rv" id="tag"></p>
+  </footer>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
